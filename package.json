@@ -1,0 +1,13 @@
+{
+  "name": "playwright-bdd-loan",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "cucumber-js",
+    "report": "node report.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "cucumber-html-reporter": "^7.2.0",
+    "playwright": "^1.49.0"
+  }
+}
